@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes</title>
+    <link rel="stylesheet" href="notes.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<body>
+    <h1>Notes App</h1>
+    <div class="note">
+    <div class="btn">
+        <button id="addbtn"><i class="bi bi-plus-square"></i><br>Add note</button>
+    </div>
+    <div class="notes" style="display: flex;">
+
+    </div>
+        <div class="noteadded"></div>
+    </div> 
+
+    <!-- form creation -->
+     <div class="addtask">
+        <div class="header">
+            <div class="heading"> 
+            <h2 style="font-weight: 500; width: 100%; background-color: purple; color: white;">Write Your Note</h2>
+            <button id="closebtn">  <i class="bi bi-x-lg"></i> </button>
+            </div>
+        <h3 style="font-weight: 500;">Title</h3>
+        <input id="key" type="text" placeholder="Enter title">
+             <h3 style="font-weight: 500;">Description</h3>
+             </div>
+              <textarea id="textbox" name="my-note"cols="30" rows="20" >
+        </textarea>
+        <div class="addnotebtn">
+            <button id="addnote">Add Note</button>
+        </div>
+
+
+     </div>
+    <script src="notes.js"></script>
+</body>
+</html>

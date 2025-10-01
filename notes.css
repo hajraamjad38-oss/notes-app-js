@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 248, 208);
+}
+h1{
+    background-color: purple;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+}
+#addbtn{
+    width: 200px;
+    height: 180px;
+    border-radius: 2px;
+    font-size: 45px;
+    margin-left: 20px;
+    margin-top: 20px;
+     transition: all 0.3s ease-in;
+}
+button:active{
+    transform: scale(1.05);
+}
+button:hover{
+    cursor: pointer;
+}
+.note{
+    display: flex;
+}
+.notes{
+    margin: 50px;
+}
+textarea{
+    height: 150px;
+    width: 350px;
+      border: 3px solid purple;
+    border-radius: 4px;
+}
+.addtask{
+    display: none;
+    background-color: white;
+    /* place-content: center;
+    margin-left: 500px; */
+    position: fixed;
+     width: 350px;
+     left: 50%;
+     right: 50%;
+     transform: translate(-50%,40%);
+     top: 5%;
+     padding: 11px;
+     border: 3px double rgb(85, 0, 85);
+     border-radius: 4px;
+}
+.header{
+    padding: 0%;
+    justify-content: start;
+        width: 350px;
+    margin-bottom: 10px;
+}
+input{
+    width: 90%;
+    height: 12px;
+    padding: 11px;
+    border: 3px solid purple;
+    border-radius: 4px;
+}
+#addnote{
+    width: 100%;
+    background-color: purple;
+    color: white;
+    font-size: 15px;
+    height: 26px;
+}
+.heading{
+    display: flex;
+    justify-content: space-between;
+}
+.heading button{
+    background: transparent;
+}
+.mynote{
+    margin-left: 8px;
+    margin-top: 20px;
+    padding: 5px;
+    width: 220px;
+    height: 170px;
+    background-color: white;
+}
+.mynote p{
+    padding: 6px;
+}
+.mynote button{
+    width: 66px;
+    height: 27px;
+    font-size: 16px;
+    background-color: purple;
+    color: white;
+    font-weight: 500;
+    margin-top: 80px;
+}
+.noteadded{
+    display: flex;
+    gap: 33px;
+}
